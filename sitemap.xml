@@ -5,15 +5,15 @@
     <lastmod>2026-11-30T16:34:32.702Z</lastmod>
   </url>
   <url>
-    <loc>https://your-website-url.example.com/about.html</loc>
-    <lastmod>2026-11-09T16:44:45.306Z</lastmod>
-  </url>
-  <url>
     <loc>https://your-website-url.example.com/index.html</loc>
     <lastmod>2026-11-13T18:56:21.580Z</lastmod>
   </url>
   <url>
+    <loc>https://your-website-url.example.com/about.html</loc>
+    <lastmod>2026-11-09T16:44:45.306Z</lastmod>
+  </url>
+  <url>
     <loc>https://your-website-url.example.com/posts/home-field-advantages/index.html</loc>
-    <lastmod>2026-12-04T20:38:18.135Z</lastmod>
+    <lastmod>2026-12-04T20:41:32.161Z</lastmod>
   </url>
 </urlset>
